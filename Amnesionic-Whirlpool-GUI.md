@@ -1,5 +1,3 @@
-# Amnesionic Whirlpool GUI
-
 If your looking to interact with your Whirlpool CLI via the GUI in a very private & Incognito way you can install a temporary GUI that gets wiped on shutdown.
 
 1. Download [TAILS USB ISO](https://tails.boum.org/install/download/index.en.html)
