@@ -6,11 +6,11 @@ If your looking to interact with your Whirlpool CLI via the GUI in a very privat
 
 3. Open Terminal
 
-4. Pull Whirlpool GUI from repo: `wget https://github.com/Samourai-Wallet/whirlpool-gui/releases/download/0.9.1/whirlpool-gui.0.9.1.AppImage`
+4. Pull Whirlpool GUI from repo: `wget https://github.com/Samourai-Wallet/whirlpool-gui/releases/download/0.10.0/whirlpool-gui.0.10.0.AppImage`
 
-5. Make Whirlpool GUI executable: `chmod +x whirlpool-gui.0.9.1.AppImage`
+5. Make Whirlpool GUI executable: `chmod +x whirlpool-gui.0.10.0.AppImage`
 
-6. LAUNCH: `./whirlpool-gui.0.9.1.AppImage`
+6. LAUNCH: `./whirlpool-gui.0.10.0.AppImage`
 
 7. Choose "Connect to remote CLI"
 
